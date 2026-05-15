@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title desc">
+  <title id="title">运行结果示意图</title>
+  <desc id="desc">展示 ESP32-S3 本地模型返回的串口评分结果。</desc>
+  <rect width="1120" height="520" fill="#f7faf7"/>
+  <rect x="70" y="56" width="980" height="408" rx="12" fill="#111827"/>
+  <rect x="70" y="56" width="980" height="48" rx="12" fill="#1f2937"/>
+  <circle cx="105" cy="80" r="7" fill="#ef4444"/>
+  <circle cx="130" cy="80" r="7" fill="#f59e0b"/>
+  <circle cx="155" cy="80" r="7" fill="#22c55e"/>
+  <text x="190" y="86" font-family="Consolas, Monaco, monospace" font-size="16" fill="#cbd5e1">ESP32-S3 UART Monitor</text>
+
+  <text x="105" y="150" font-family="Consolas, Monaco, monospace" font-size="21" fill="#93c5fd">I (1024) app: waiting for JPEG_START</text>
+  <text x="105" y="192" font-family="Consolas, Monaco, monospace" font-size="21" fill="#a7f3d0">ESP32_READY_JPEG</text>
+  <text x="105" y="234" font-family="Consolas, Monaco, monospace" font-size="21" fill="#cbd5e1">UPLOAD_OK bytes=18432 decode_ms=7.84</text>
+  <text x="105" y="276" font-family="Consolas, Monaco, monospace" font-size="21" fill="#fde68a">model input: RGB888 96x96 NCHW</text>
+  <text x="105" y="318" font-family="Consolas, Monaco, monospace" font-size="24" font-weight="700" fill="#34d399">FACE:score=83.42 raw=0.8342 latency_ms=15.20</text>
+  <text x="105" y="370" font-family="Microsoft YaHei, Arial, sans-serif" font-size="19" fill="#e5e7eb">评分含义：镜头前综合表现较好，图像清晰度、角度、光照满足端侧评分要求。</text>
+
+  <rect x="782" y="138" width="210" height="210" rx="105" fill="#e5e7eb"/>
+  <circle cx="887" cy="221" r="48" fill="#94a3b8"/>
+  <path d="M800 339 C822 285, 952 285, 974 339" fill="#94a3b8"/>
+  <rect x="760" y="378" width="254" height="48" rx="8" fill="#2563eb"/>
+  <text x="887" y="409" text-anchor="middle" font-family="Microsoft YaHei, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">本地推理完成</text>
+</svg>
